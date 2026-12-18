@@ -1,7 +1,7 @@
 STELLA Monitor
 
 Letzter erfolgreicher Check:
-17.12.2026 12:55:42
+18.12.2026 12:36:18
 
 Ort:
 Köln
